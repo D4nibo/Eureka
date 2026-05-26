@@ -216,3 +216,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Eureka-related files and folders
+storage/db/
+
+drop_zone/Data_Science_&_AI/*
+!drop_zone/Data_Science_&_AI/.gitkeep
+
+drop_zone/Infrastructure_Automation/*
+!drop_zone/Infrastructure_Automation/.gitkeep
+
+drop_zone/Linux_for_Data_Scientists/*
+!drop_zone/Linux_for_Data_Scientists/.gitkeep
+
+venv_eureka/
+bachproef_nl/
+installed.txt
