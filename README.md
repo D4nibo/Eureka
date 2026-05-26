@@ -30,4 +30,6 @@ In this repository, you will also find the paper written during this project. Th
 
 To protect the intellectual property of the course materials and their authors, neither the original course materials nor the resulting database are included in this repository. The repository only provides the code and project structure necessary to understand and run the prototype.
 
-**Work in progress:** Adding comments to the code
+**Work in progress:** 
+- Adding comments to the code
+- Logs
