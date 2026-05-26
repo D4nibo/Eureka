@@ -22,9 +22,18 @@ In the folder named examples, you will find two files:
 
 As is, the prototype requires a Hugging Face API key. If you wish to use an OpenAI model, an OpenAI API key is also required.
 
+## Stack
+
+The following notable technologies were used during this project:
+- Python
+- LangChain
+- Hugging Face embeddings
+- ChromaDB
+- Marker
+ 
 ## Notes
 
-I would like to thank Bert Van Vreckem (@bertvv), who was my supervisor during this bachelor's final project and who came up with the original idea.
+I would like to thank [Bert Van Vreckem](https://github.com/bertvv), who was my supervisor during this bachelor's final project and who came up with the original idea.
 
 In this repository, you will also find the paper written during this project. The original paper was written in dutch and is currently being translated. 
 
